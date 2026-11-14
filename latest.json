@@ -1,17 +1,17 @@
 {
   "version": "0.1.5",
-  "build": 200,
-  "displayBuild": 5,
-  "released": "2026-11-13",
+  "build": 201,
+  "displayBuild": 6,
+  "released": "2026-11-14",
   "file": "NXG Takeoff-0.1.5-arm64.pkg",
   "notarized": false,
   "url": "https://github.com/AdamBarisich/nxg-releases/releases/latest/download/NXG.Takeoff-0.1.5-arm64.pkg",
-  "sha256": "d623a7d72a0875a7e1ffa9185416f7f74764d8896fb468faa6fd8721f987a1ee",
-  "bytes": 226257555,
+  "sha256": "d6a3adf16583833a47f6b9e7f19bb7a10c9d1ada28761f6cd059307a9409df38",
+  "bytes": 226279460,
   "zipFile": "NXG Takeoff-0.1.5-arm64-mac.zip",
   "zipUrl": "https://github.com/AdamBarisich/nxg-releases/releases/latest/download/NXG.Takeoff-0.1.5-arm64-mac.zip",
-  "zipSha256": "e66408b8cceb83cce953758751a202bb6027afe39d0b73676b16ae28e62cbf57",
-  "zipBytes": 218438191,
-  "notes": "Faster takeoff, automatic takeoff, and working as a team.\n\n**Takeoff tools**\n- **Draw once for several conditions.** Shift-click floor, base and ceiling,\n  outline the room once, and each gets its own quantity.\n- **Doors and windows come off the wall.** Click an opening onto a wall run and\n  the wall loses its width and its area.\n- **Linked typicals.** Take off one unit, place it on every typical sheet, and\n  change the original to change them all.\n- **A legend on each sheet** with that sheet's quantities, printed with it.\n- **Drops and round-up** per segment on linear conditions, for MEP runs.\n\n**Automatic takeoff, on this Mac**\n- **Rooms from their labels** (⇧R): net area and perimeter for every named room.\n- **Walls from the drawing** (⇧W): centerline length from the plan's own lines.\n- **Count a text** (⇧T): every D1 or WH-1 on the sheet or the whole set, exact.\n- **Pattern search** (P): box a hatch and get every area filled with it.\n- **Auto count** finds mirrored symbols, skips legends, and searches every sheet.\n- Every result is a draft you review before it is added. Nothing is uploaded.\n\n**Working together, through your team server**\n- **Sign in first.** NXG now opens on a sign-in page. On your Mac: click\n  *Start the team server on this Mac*, then create the Admin account. Invite\n  your crew from Team ▾ → People…. In Settings → Team, tick *Other Macs in the\n  office can connect* (and *Start it when this Mac starts*); teammates enter\n  the address shown there and their invite code.\n- **Several people on one job at once**: everyone draws, moves and prices at\n  the same time and sees the others within a second — their marks, pointer and\n  sheet. Undo takes back only your own changes. Dropped connection: keep\n  working; it catches up.\n- **Admin, Manager, Member.** Managers invite Members and decide per person:\n  sees prices, edits rates, sends proposals, creates share links, sees all jobs.\n  Someone who can't see prices never receives them.\n- **Comments, statuses, lock and approve** on any mark; a live markups list\n  with a summary PDF; a session record of who did what; @mentions.\n- **Share links**: a client or sub opens the job in any browser — plans,\n  markup, comments, never prices.\n- **Jobs, price book and templates live on the server**, with versions you can\n  restore and nightly backups of the server's folder.\n\n**Also**\n- **Help → NXG Takeoff Help** (⇧⌘/): a searchable guide.\n- Scales read correctly off title blocks that put the date before the scale.\n- Job cost's material/labor/sub budget covers only the work you were paid for.",
-  "sig": "WmTM7lHka557wlPMCHGwOtNimXFhAaVmGL4PTw1z5wVWN1dxcNTyhZMtPulPIeVItkzKLLw+v2H4vvUVCdKmBA=="
+  "zipSha256": "af550867af4f1d94e642f5dce5aaac60ce43b57de09801b10cdcf44647c38702",
+  "zipBytes": 218454458,
+  "notes": "A cleaner, quieter NXG Takeoff. Same tools, more room for the drawing.\n\n**One bar at the top**\n- The toolbar now sits in the title bar, so the sheet gets the space the\n  second bar used to take. Home, the job name, Editor/Takeoff, Open, Save,\n  Export, the pages and zoom are all in that one row.\n- **Ask NXG** is a button at the right of the bar (⌘J). It opens over the\n  sheet and Escape puts it away, instead of holding a whole tab.\n\n**The panels**\n- In Editor, the right-hand panel shows the settings of the tool in your hand\n  or the mark you clicked.\n- In Takeoff, each group is one line: colour, name, quantity and money, with\n  every amount lined up. Item names show in full.\n- The tools on the left are grouped (text, lines, shapes, measuring, counting\n  and more), and hovering a tool shows its shortcut letter.\n- The totals fold to Cost and Estimate; click Quantities for the rest. The\n  scale reads the way the sheet says it (\"1/4\" = 1'-0\"\").\n\n**Settings**\n- Rebuilt, with a sidebar grouped by what is yours and what is shared with the\n  company, a search box (⌘F), and Save buttons that only wake when something\n  changed. Light or dark is in Settings → General.\n\n**Fixes**\n- Job cost no longer shows the whole contract as \"profit to date\" before\n  anything has been spent.\n- Check this bid no longer flags a sub's bid or an allowance as a typo.\n- Sub bids counts a trade that is already carried at a sub's price.\n- Messages that said \"save first\" now have a Save button.\n- Tooltips are readable in light mode.",
+  "sig": "HZRRNVdcppjkmiie4Xev6zfXqNGetRcCkXsUKhqinVmnIvbq/NmMXRsRqakxGgkBTvI1T9PiY9MfLwp3727ABw=="
 }
