@@ -1,17 +1,17 @@
 {
   "version": "0.1.5",
-  "build": 201,
-  "displayBuild": 6,
-  "released": "2026-11-14",
-  "file": "NXG Takeoff-0.1.5-arm64.pkg",
+  "build": 203,
+  "displayBuild": 8,
+  "released": "2026-12-04",
+  "file": "NXG Takeoff-0.1.5-Apple-chip.pkg",
   "notarized": false,
-  "url": "https://github.com/AdamBarisich/nxg-releases/releases/latest/download/NXG.Takeoff-0.1.5-arm64.pkg",
-  "sha256": "d6a3adf16583833a47f6b9e7f19bb7a10c9d1ada28761f6cd059307a9409df38",
-  "bytes": 226279460,
+  "url": "https://github.com/AdamBarisich/nxg-releases/releases/latest/download/NXG.Takeoff-0.1.5-Apple-chip.pkg",
+  "sha256": "76b438c17c00ba71afb45a1ee8128a31d835306b001532f9bae65ff0de89b9b4",
+  "bytes": 213639056,
   "zipFile": "NXG Takeoff-0.1.5-arm64-mac.zip",
   "zipUrl": "https://github.com/AdamBarisich/nxg-releases/releases/latest/download/NXG.Takeoff-0.1.5-arm64-mac.zip",
-  "zipSha256": "af550867af4f1d94e642f5dce5aaac60ce43b57de09801b10cdcf44647c38702",
-  "zipBytes": 218454458,
+  "zipSha256": "39b944d4d86f86c042a1a0c6c0fd2f25932f859d375e46cb9253c95d6601182b",
+  "zipBytes": 206259068,
   "notes": "A cleaner, quieter NXG Takeoff. Same tools, more room for the drawing.\n\n**One bar at the top**\n- The toolbar now sits in the title bar, so the sheet gets the space the\n  second bar used to take. Home, the job name, Editor/Takeoff, Open, Save,\n  Export, the pages and zoom are all in that one row.\n- **Ask NXG** is a button at the right of the bar (⌘J). It opens over the\n  sheet and Escape puts it away, instead of holding a whole tab.\n\n**The panels**\n- In Editor, the right-hand panel shows the settings of the tool in your hand\n  or the mark you clicked.\n- In Takeoff, each group is one line: colour, name, quantity and money, with\n  every amount lined up. Item names show in full.\n- The tools on the left are grouped (text, lines, shapes, measuring, counting\n  and more), and hovering a tool shows its shortcut letter.\n- The totals fold to Cost and Estimate; click Quantities for the rest. The\n  scale reads the way the sheet says it (\"1/4\" = 1'-0\"\").\n\n**Settings**\n- Rebuilt, with a sidebar grouped by what is yours and what is shared with the\n  company, a search box (⌘F), and Save buttons that only wake when something\n  changed. Light or dark is in Settings → General.\n\n**Fixes**\n- Job cost no longer shows the whole contract as \"profit to date\" before\n  anything has been spent.\n- Check this bid no longer flags a sub's bid or an allowance as a typo.\n- Sub bids counts a trade that is already carried at a sub's price.\n- Messages that said \"save first\" now have a Save button.\n- Tooltips are readable in light mode.",
-  "sig": "HZRRNVdcppjkmiie4Xev6zfXqNGetRcCkXsUKhqinVmnIvbq/NmMXRsRqakxGgkBTvI1T9PiY9MfLwp3727ABw=="
+  "sig": "pw/wxuyeB2hkCLnympOpvx/1qZsAFW65JJXy2oThtO9nghMWaRpwYkSuivpb3hs9AciXKiXlmxN/DbzY9WR+DQ=="
 }
